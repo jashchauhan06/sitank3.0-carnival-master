@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from 'react';
 import Hero from './Hero';
 import { Corners, SecHead, Snow, NumericText } from './bits';
-import { EVENT, NAV, ABOUT, PITCH, FLOW, WHY, TITLE_TIERS, PAST_SPONSORS, GALLERY, CONTACTS, TEAM } from './content';
+import { EVENT, NAV, ABOUT, PITCH, FLOW, WHY, TITLE_TIERS, PAST_SPONSORS, GALLERY, CONTACTS, TEAM, art } from './content';
 
 const CONTACT_EMAIL = 'ecell@sitnagpur.siu.edu.in';
 
@@ -207,7 +207,7 @@ export default function App() {
     <div className="site-shell" onDragStartCapture={event => event.preventDefault()} onClickCapture={handleSectionNavigation}>
       <div className={`preloader${loading ? '' : ' is-ready'}`} aria-hidden={!loading}>
         <div className="preloader-content" role="status" aria-live="polite">
-          <img src="/art/tent-top.webp" alt="" />
+          <img src={art('tent-top.webp')} alt="" />
           <p>Entrepreneurship Cell, SIT Nagpur</p>
           <h1>SITank 3.0</h1>
           <span className="preloader-message">Preparing the winter carnival</span>
@@ -217,7 +217,7 @@ export default function App() {
       <Snow />
       <nav className={`nav ${navExpanded ? 'is-expanded' : 'is-collapsed'}`} aria-label="Sections" onClick={handleNavClick}>
         <div className="inner">
-          <a className="brand" href="#top" tabIndex={navExpanded ? 0 : -1}><img src="/art/tent-top.webp" alt="" /><NumericText value={EVENT.name} /></a>
+          <a className="brand" href="#top" tabIndex={navExpanded ? 0 : -1}><img src={art('tent-top.webp')} alt="" /><NumericText value={EVENT.name} /></a>
           <ul aria-hidden={!navExpanded}>
             {NAV.map(n => <li key={n.id}><a href={'#' + n.id} aria-current={active === n.id} tabIndex={navExpanded ? 0 : -1}><NumericText value={n.label} /></a></li>)}
           </ul>
@@ -336,9 +336,9 @@ export default function App() {
       </main>
 
       <footer className="gut">
-        <img className="bush-l" src="/art/bush-l.webp" alt="" /><img className="bush-r" src="/art/bush-r.webp" alt="" />
+        <img className="bush-l" src={art('bush-l.webp')} alt="" /><img className="bush-r" src={art('bush-r.webp')} alt="" />
         <div className="inner">
-          <div className="fm"><img src="/art/tent-top.webp" alt="" /><strong><NumericText value={EVENT.name} /></strong></div>
+          <div className="fm"><img src={art('tent-top.webp')} alt="" /><strong><NumericText value={EVENT.name} /></strong></div>
           <div className="ribbon"><span>{EVENT.ribbon}</span></div>
           <p>{EVENT.tagline} {'·'} <NumericText value="4–6 FEB 2027" /> {'·'} SIT NAGPUR</p>
         </div>

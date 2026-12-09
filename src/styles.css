@@ -131,13 +131,13 @@ a { color: inherit; }
 .glow { animation: glow 3.6s ease-in-out infinite; }
 .glow.slow { animation-duration: 5.2s; animation-delay: -1.4s; }
 @keyframes glow { 50% { filter: brightness(1.28) drop-shadow(0 0 10px rgb(246 196 106 / .55)); } }
-.ticket { position: relative; z-index: 16; align-self: center; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 22px; margin: -6% 16px clamp(20px, 3.5vh, 36px); padding: 12px 26px; border: 1px solid rgb(246 230 207 / .56); border-radius: 999px; background: #131b30 url('/art/date-timer-bg.png') center / cover no-repeat; box-shadow: 0 6px 18px rgb(0 0 0 / .26); font-family: var(--f-display); font-weight: 500; font-size: clamp(14px, 1.6vw, 18px); }
+.ticket { position: relative; z-index: 16; align-self: center; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 22px; margin: -6% 16px clamp(20px, 3.5vh, 36px); padding: 12px 26px; border: 1px solid rgb(246 230 207 / .56); border-radius: 999px; background: #131b30 url('/art/date-timer-bg.webp') center / cover no-repeat; box-shadow: 0 6px 18px rgb(0 0 0 / .26); font-family: var(--f-display); font-weight: 500; font-size: clamp(14px, 1.6vw, 18px); }
 .ticket .it { display: flex; align-items: center; gap: 10px; }
 .ticket svg { width: 22px; height: 22px; flex: none; }
 .ticket .sep { width: 1px; height: 26px; background: rgb(246 230 207 / .5); }
 .ticket sup { font-size: .6em; }
 @media (max-width: 520px) { .ticket .sep { display: none; } .ticket { border-radius: 18px; } }
-.countdown { position: relative; z-index: 16; display: flex; justify-content: center; gap: clamp(14px, 4vw, 36px); margin: 0 0 clamp(22px, 4vh, 40px); padding: 10px 20px; border: 1px solid rgb(246 230 207 / .56); border-radius: 999px; background: #131b30 url('/art/date-timer-bg.png') center / cover no-repeat; box-shadow: 0 6px 18px rgb(0 0 0 / .26); font-variant-numeric: tabular-nums; }
+.countdown { position: relative; z-index: 16; display: flex; justify-content: center; gap: clamp(14px, 4vw, 36px); margin: 0 0 clamp(22px, 4vh, 40px); padding: 10px 20px; border: 1px solid rgb(246 230 207 / .56); border-radius: 999px; background: #131b30 url('/art/date-timer-bg.webp') center / cover no-repeat; box-shadow: 0 6px 18px rgb(0 0 0 / .26); font-variant-numeric: tabular-nums; }
 .hero-cta { display: flex; align-items: center; justify-content: center; width: max-content; text-align: center; position: relative; z-index: 16; align-self: center; margin: -10px 0 26px; border-radius: 9999px; }
 .hero-cta span { display: block; position: static; padding-left: .2em; text-align: center; }
 .countdown div { display: grid; justify-items: center; }
@@ -317,8 +317,8 @@ footer .bush-l { left: 0; } footer .bush-r { right: 0; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .nav .inner, .nav .brand, .nav ul, .nav .cta, .nav .nav-toggle, .flow { transition: none; } .glow { animation: none; } #snow { display: none; } .snap { transition: none; } }
 
 /* Custom cursor, tightly cropped and sized for browser limits. */
-body { cursor: url('/art/winter-cursor-crisp.png') 4 5, auto; }
-body a, body button, body [role='button'], body input[type='button'], body input[type='submit'], body select { cursor: url('/art/winter-cursor-crisp.png') 4 5, pointer !important; }
+body { cursor: url('/art/winter-cursor-crisp.webp') 4 5, auto; }
+body a, body button, body [role='button'], body input[type='button'], body input[type='submit'], body select { cursor: url('/art/winter-cursor-crisp.webp') 4 5, pointer !important; }
 
 /* ---------- wide-screen composition ---------- */
 @media (min-width: 1100px) {

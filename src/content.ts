@@ -1,5 +1,7 @@
 import type { IconName } from './bits';
 
+export const art = (file: string) => `${import.meta.env.BASE_URL}art/${file}`;
+
 // All page copy lives here. Text from the SITank 3.0 brochure (Copy of About Sit.pdf); "TBA" items are blank in the brochure.
 export const EVENT = {
   presenter: 'Entrepreneurship Cell, SIT Nagpur',
@@ -69,34 +71,36 @@ export const BENEFITS: readonly Benefit[] = [
 export const TITLE_TIERS: readonly string[] = ['Digital & Media Visibility', 'On-Ground Branding', 'Engagement & Participation', 'Merchandise & Branding'];
 
 export const PAST_SPONSORS = [
-  { name: 'Insterra', logo: '/art/insterra.webp' },
-  { name: 'Incubein Foundation', logo: '/art/Incubein%20Foundation.webp' },
-  { name: 'Harrier', logo: '/art/Harrier.webp' },
+  { name: 'Insterra', logo: art('insterra.webp') },
+  { name: 'Incubein Foundation', logo: art('Incubein%20Foundation.webp') },
+  { name: 'Harrier', logo: art('Harrier.webp') },
 ] as const;
 
 export interface Snap { caption: string; alt: string; image: string; tilt: number }
 export const GALLERY: readonly Snap[] = [
-  { image: '/art/optimized/gallery/1.webp', alt: 'Guests and students at an inauguration ribbon cutting', caption: 'Inauguration', tilt: -2.5 },
-  { image: '/art/optimized/gallery/2.webp', alt: 'A mentor and students discussing a robotics project', caption: 'Project Demo', tilt: 1.8 },
-  { image: '/art/optimized/gallery/3.webp', alt: 'Guests visiting student exhibition displays', caption: 'Jury Walkthrough', tilt: -1.2 },
-  { image: '/art/optimized/gallery/4.webp', alt: 'Students presenting projects at exhibition stalls', caption: 'Exhibition Stalls', tilt: 2.2 },
-  { image: '/art/optimized/gallery/5.webp', alt: 'A mentor speaking with a student team at their stall', caption: 'Mentor Session', tilt: -1.8 },
-  { image: '/art/optimized/gallery/6.webp', alt: 'SITank participants gathered outside the institute', caption: 'SITank Community', tilt: 1.2 },
-  { image: '/art/optimized/gallery/7.webp', alt: 'Guests viewing a student project beneath a red canopy', caption: 'Live Demonstrations', tilt: -1.5 },
-  { image: '/art/optimized/gallery/8.webp', alt: 'Audience attending a startup pitching session', caption: 'Pitching Session', tilt: 1.6 },
+  { image: art('optimized/gallery/1.webp'), alt: 'Guests and students at an inauguration ribbon cutting', caption: 'Inauguration', tilt: -2.5 },
+  { image: art('optimized/gallery/2.webp'), alt: 'A mentor and students discussing a robotics project', caption: 'Project Demo', tilt: 1.8 },
+  { image: art('optimized/gallery/3.webp'), alt: 'Guests visiting student exhibition displays', caption: 'Jury Walkthrough', tilt: -1.2 },
+  { image: art('optimized/gallery/4.webp'), alt: 'Students presenting projects at exhibition stalls', caption: 'Exhibition Stalls', tilt: 2.2 },
+  { image: art('optimized/gallery/5.webp'), alt: 'A mentor speaking with a student team at their stall', caption: 'Mentor Session', tilt: -1.8 },
+  { image: art('optimized/gallery/6.webp'), alt: 'SITank participants gathered outside the institute', caption: 'SITank Community', tilt: 1.2 },
+  { image: art('optimized/gallery/7.webp'), alt: 'Guests viewing a student project beneath a red canopy', caption: 'Live Demonstrations', tilt: -1.5 },
+  { image: art('optimized/gallery/8.webp'), alt: 'Audience attending a startup pitching session', caption: 'Pitching Session', tilt: 1.6 },
 ];
 
 export interface Contact { name: string; phone: string; email: string; photo: string; role: string }
 export const CONTACTS: readonly Contact[] = [
-  { name: 'Nehal Saad', role: 'Coordinator', phone: '+91 7499516411', email: 'nehal.saad.batch2025@sitnagpur.siu.edu.in', photo: '/art/optimized/team/NehalSaad.webp' },
-  { name: 'Parth Tiwaskar', role: 'Coordinator', phone: '+91 9112374118', email: 'parth.tiwaskar.batch2024@sitnagpur.siu.edu.in', photo: '/art/optimized/team/parth-tiwaskar.webp' },
-  { name: 'Siddhesh Thakur', role: 'Co-Coordinator', phone: '+91 9930577000', email: 'siddhesh.thakur.batch2025@sitnagpur.siu.edu.in', photo: '/art/optimized/team/siddesh-thakur.webp' },
-  { name: 'Aaditya Wanjari', role: 'Co-Coordinator', phone: '+91 7558783048', email: 'aaditya.wanjari.batch2025@sitnagpur.siu.edu.in', photo: '/art/optimized/team/Aditya wanjari.webp' },
-  { name: 'Laksh Rathi', role: 'Co-Coordinator', phone: '+91 9529641866', email: 'laksh.rathi.batch2026@sitnagpur.siu.edu.in', photo: '/art/optimized/team/Laksh Rathi.webp' },
-  { name: 'Anirudh Jajoo', role: 'Co-Coordinator', phone: '+91 8668693168', email: 'anirudh.jajoo.batch2026@sitnagpur.siu.edu.in', photo: '/art/optimized/team/Anirudh Jajoo.webp' },
-  { name: 'Jash Chauhan', role: 'Web & IT', phone: '+91 9595518881', email: 'jash.chauhan.batch2025@sitnagpur.siu.edu.in', photo: '/art/optimized/team/jash.webp' },
-  { name: 'Ansh Sonkusare', role: 'Web & IT', phone: '+91 9579966140', email: 'ansh.sonkusare.batch2026@sitnagpur.siu.edu.in', photo: '/art/optimized/team/no-image.png' }
+  { name: 'Nehal Saad', role: 'Coordinator', phone: '+91 7499516411', email: 'nehal.saad.batch2025@sitnagpur.siu.edu.in', photo: art('optimized/team/NehalSaad.webp') },
+  { name: 'Parth Tiwaskar', role: 'Coordinator', phone: '+91 9112374118', email: 'parth.tiwaskar.batch2024@sitnagpur.siu.edu.in', photo: art('optimized/team/parth-tiwaskar.webp') },
+  { name: 'Siddhesh Thakur', role: 'Co-Coordinator', phone: '+91 9930577000', email: 'siddhesh.thakur.batch2025@sitnagpur.siu.edu.in', photo: art('optimized/team/siddesh-thakur.webp') },
+  { name: 'Aaditya Wanjari', role: 'Co-Coordinator', phone: '+91 7558783048', email: 'aaditya.wanjari.batch2025@sitnagpur.siu.edu.in', photo: art('optimized/team/Aditya wanjari.webp') },
+  { name: 'Laksh Rathi', role: 'Co-Coordinator', phone: '+91 9529641866', email: 'laksh.rathi.batch2026@sitnagpur.siu.edu.in', photo: art('optimized/team/Laksh Rathi.webp') },
+  { name: 'Anirudh Jajoo', role: 'Co-Coordinator', phone: '+91 8668693168', email: 'anirudh.jajoo.batch2026@sitnagpur.siu.edu.in', photo: art('optimized/team/Anirudh Jajoo.webp') },
 ];
 
 export interface TeamMember { name: string; role: string; photo: string; temporaryPhoto?: boolean }
-export const TEAM: readonly TeamMember[] = CONTACTS.map(({ name, role, photo }) => ({ name, role, photo }));
+export const TEAM: readonly TeamMember[] = [
+  ...CONTACTS.map(({ name, role, photo }) => ({ name, role, photo })),
+  { name: 'Jash Chauhan', role: 'Web & IT', photo: art('optimized/team/jash.webp') },
+  { name: 'Ansh Sonkusare', role: 'Web & IT', photo: art('optimized/team/ansh.webp') },
+];
