@@ -55,12 +55,10 @@ function ContactIcon({ type }: { type: 'location' | 'email' | 'phone' }) {
 }
 
 function ContactSection() {
+  const [formMsg, setFormMsg] = useState('');
   const sendMessage = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const subject = String(data.get('subject') || 'SITank 3.0 enquiry');
-    const body = `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`;
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    setFormMsg(`Form submission is not implemented yet. Kindly contact us on our email: ${CONTACT_EMAIL}.`);
   };
 
   return <section className="band gut contact-section" id="contact">
@@ -99,7 +97,9 @@ function ContactSection() {
             <button className="contact-submit" type="submit"><span aria-hidden="true">✉</span> Send message</button>
             <span className="submit-sparkle" aria-hidden="true">✦　·　✧　·　✦</span>
           </div>
-          <p className="form-helper">Opens your email app to send your message.</p>
+          <p className="form-helper" role={formMsg ? 'alert' : undefined} style={formMsg ? { color: '#ff9494', fontWeight: 600 } : undefined}>
+            {formMsg || `Direct form submission is not yet active — email us at ${CONTACT_EMAIL}.`}
+          </p>
         </form>
       </div>
     </div>
